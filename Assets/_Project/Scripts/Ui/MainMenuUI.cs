@@ -30,16 +30,16 @@ namespace _Project.Scripts.Ui
 
         private void Awake()
         {
-            #if UNITY_ANDROID || UNITY_IOS
+        #if (UNITY_ANDROID || UNITY_IOS || UNITY_WEBGL) && !UNITY_EDITOR
             if (exitButton != null)
             {
                 exitButton.gameObject.SetActive(false);
             }
-            #endif
+        #endif
 
             if (confirmPopup == null)
             {
-                confirmPopup = FindObjectOfType<ConfirmPopupUI>(true);
+                confirmPopup = FindFirstObjectByType<ConfirmPopupUI>(FindObjectsInactive.Include);
                 if (confirmPopup == null)
                 {
                     var popupObj = GameObject.Find("ConfirmPopup");

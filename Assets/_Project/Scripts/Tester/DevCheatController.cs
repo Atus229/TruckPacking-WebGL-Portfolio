@@ -16,6 +16,7 @@ namespace _Project.Scripts.Tester
     /// </summary>
     public class DevCheatController : MonoBehaviour
     {
+#if UNITY_EDITOR
         [Header("Tùy chọn")]
         [SerializeField] private bool showDebugHUD = false;
 
@@ -132,5 +133,6 @@ namespace _Project.Scripts.Tester
             GUI.Label(new Rect(20, 140, 300, 20), "<b>[F3]</b>: Tua hết ngày | <b>[F4]</b>: Nâng cấp Max");
             GUI.Label(new Rect(20, 160, 300, 20), "<b>[Phím 7]</b>: Nhảy thẳng Ngày 7 test Thắng/Thua");
         }
+#endif
     }
 }

@@ -59,7 +59,7 @@ namespace _Project.Scripts.Ui
 
             if (confirmPopup == null)
             {
-                confirmPopup = FindObjectOfType<ConfirmPopupUI>(true);
+                confirmPopup = FindFirstObjectByType<ConfirmPopupUI>(FindObjectsInactive.Include);
                 if (confirmPopup == null)
                 {
                     var popupObj = GameObject.Find("ConfirmPopup");
@@ -77,8 +77,13 @@ namespace _Project.Scripts.Ui
             if (mainMenuButton != null)
                 mainMenuButton.onClick.AddListener(OnMainMenuButtonClicked);
 
+#if (UNITY_ANDROID || UNITY_IOS || UNITY_WEBGL) && !UNITY_EDITOR
             if (quitGameButton != null)
-                quitGameButton.onClick.AddListener(OnQuitGameButtonClicked);
+            {
+                quitGameButton.gameObject.SetActive(false);
+
+            }
+#endif
 
             // Gán sự kiện chỉnh âm thanh
             if (bgmSlider != null)

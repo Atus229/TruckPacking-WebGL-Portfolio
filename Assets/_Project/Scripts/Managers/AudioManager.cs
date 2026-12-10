@@ -107,7 +107,6 @@ namespace _Project.Scripts.Managers
                 bgmSource.volume = bgmVolume;
             }
             PlayerPrefs.SetFloat(PrefKeyBgmVolume, bgmVolume);
-            //PlayerPrefs.Save();
         }
 
         public void SetSFXVolume(float volume)
@@ -118,7 +117,6 @@ namespace _Project.Scripts.Managers
                 sfxSource.volume = sfxVolume;
             }
             PlayerPrefs.SetFloat(PrefKeySfxVolume, sfxVolume);
-            //PlayerPrefs.Save();
         }
 
         private void OnApplicationQuit()

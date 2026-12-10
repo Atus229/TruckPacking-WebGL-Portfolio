@@ -162,7 +162,7 @@ namespace _Project.Scripts.Ui
         {
             if (Instance == null)
             {
-                Instance = FindObjectOfType<ConfirmPopupUI>(true);
+                Instance = FindFirstObjectByType<ConfirmPopupUI>(FindObjectsInactive.Include);
             }
 
             if (Instance == null)
