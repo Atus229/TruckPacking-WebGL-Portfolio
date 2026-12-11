@@ -6,11 +6,6 @@ A 2D spatial cargo-packing and time-budget economy simulation built in Unity 6 (
 ![C#](https://img.shields.io/badge/Language-C%23-239120?logo=csharp)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20WebGL-blue)
 
-![Main Menu and Job Board](docs/screenshot1.png)
-<!-- Capture: PackingScene showing the Job Board UI with customer orders and remaining day time budget -->
-
-![Gameplay Packing Demo](docs/gameplay.gif)
-<!-- Capture: Dragging and rotating (R) polyomino items onto the truck grid with green/red placement previews and TimeGaugeUI updating -->
 
 ## Overview
 
