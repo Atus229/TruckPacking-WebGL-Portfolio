@@ -26,6 +26,10 @@ Run a small moving business across a **7-day campaign** with a **$5,000 earnings
 
 ## Key Features
 
+| Job Board | Upgrade Shop |
+|---|---|
+| ![Job Board](docs/job-board.png) | ![Upgrade Shop](docs/upgrade-shop.png) |
+
 - **Polyomino Grid Packing:** Drag-and-drop placement with live valid/invalid cell previews, 90° rotation, and automatic snap-back on invalid drops.
 - **Two-Layer Time-Budget Economy:** Manage a fixed daily time budget (`180s` base) while evaluating each delivery's `HandlingTime` against `[Tmin, Tmax]` (`-1 star` per `5s` overdue, min 1 star).
 - **Dynamic Job Board & Constraints:** Accordion job cards auto-lock by remaining time or reputation stars, with special conditions (`RequiredMinGold`, `RequiredItem`).
